@@ -97,16 +97,13 @@ footer a:hover { color: white; }
 .portrait { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 26%; }
 .person h3 { margin-top: .8rem; font-size: 1.25rem; }
 .person p { color: var(--muted); margin-block: .25rem; }
-.profile-links { display: flex; justify-content: center; align-items: start; gap: .5rem; margin: .7rem .3rem 0; }
-.profile-links a { display: grid; justify-items: center; gap: .28rem; min-width: 0; font-size: .875rem; line-height: 1.35; color: var(--muted); }
-.profile-links a:first-child { flex-shrink: 0; white-space: nowrap; }
-.profile-icon { display: grid; place-items: center; width: 2.5rem; height: 2.5rem; border-radius: 50%; background: #fff1f2; }
-.profile-icon .ui-icon { width: 1.15rem; height: 1.15rem; }
-.profile-links a:hover, .profile-links a:focus-visible { color: var(--red); }
-.profile-links a:is(:hover, :focus-visible) .profile-icon { background: var(--red); }
+.profile-links { display: flex; justify-content: center; gap: .5rem; margin: .7rem .3rem 0; }
+.profile-links a { display: grid; place-items: center; width: 2.75rem; height: 2.75rem; border-radius: 50%; background: #fff1f2; }
+.profile-links .ui-icon { width: 1.15rem; height: 1.15rem; }
+.profile-links a:is(:hover, :focus-visible) { background: var(--red); }
 .profile-links a:is(:hover, :focus-visible) .ui-icon { filter: brightness(0) invert(1); }
 @media (prefers-reduced-motion: no-preference) {
-  .profile-icon, .hero .button { transition: background-color .15s ease-out; }
+  .profile-links a, .hero .button { transition: background-color .15s ease-out; }
   .news-card { transition: border-color .15s, box-shadow .15s; }
 }
 .staff { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
