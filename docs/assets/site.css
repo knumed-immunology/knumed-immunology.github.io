@@ -97,8 +97,10 @@ footer a:hover { color: white; }
 .portrait { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 26%; }
 .person h3 { margin-top: .8rem; font-size: 1.25rem; }
 .person p { color: var(--muted); margin-block: .25rem; }
-.profile-links { display: flex; justify-content: center; gap: .5rem; margin: .7rem .3rem 0; }
-.profile-links a { display: grid; place-items: center; width: 2.75rem; height: 2.75rem; border-radius: 50%; background: #fff1f2; }
+.profile-links { display: flex; justify-content: center; margin: .7rem .3rem 0; }
+.profile-links > * { display: grid; place-items: center; width: 2.75rem; height: 2.75rem; border-radius: 50%; background: #fff1f2; }
+.profile-links .home-unavailable { background: #f0f0f0; }
+.home-unavailable .ui-icon { filter: grayscale(1); opacity: .7; }
 .profile-links .ui-icon { width: 1.15rem; height: 1.15rem; }
 .profile-links a:is(:hover, :focus-visible) { background: var(--red); }
 .profile-links a:is(:hover, :focus-visible) .ui-icon { filter: brightness(0) invert(1); }
