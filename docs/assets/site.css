@@ -103,8 +103,7 @@ footer a:hover { color: white; }
 .inner section + section { margin-top: 3.25rem; }
 .prose { max-width: 860px; }
 .department-about { max-width: none; }
-.department-about > p { max-width: 860px; }
-.department-about a, .department-history > h2, .department-history h3 span { color: var(--red); }
+.department-about a, .department-history h3 span { color: var(--red); }
 .prose p { line-height: 1.9; margin: 1rem 0; }
 .department-about p { line-height: 1.65; }
 .prose h2 { margin: 3rem 0 1rem; }
@@ -120,6 +119,7 @@ footer a:hover { color: white; }
 }
 .toc a { text-decoration: none; }
 .toc a:hover, .toc a:focus-visible { text-decoration: underline; }
+.toc > ul { list-style: none; margin: 0; padding: 0; }
 .toc ol { margin-block: .3rem; padding-inline-start: 1.6rem; }
 .references { margin-top: 2.2rem; border-top: 1px solid var(--line); font-size: .9rem; }
 .references h2 { margin: 1.25rem 0 .5rem; font-size: 1.15rem; }
