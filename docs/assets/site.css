@@ -86,7 +86,14 @@ footer a:hover { color: white; }
 .toc { background: var(--pale); border-left: 3px solid var(--red); padding: 1rem 1.3rem; border-radius: .3rem; }
 .toc ol { margin-block: .3rem; padding-inline-start: 1.6rem; }
 .references { margin-top: 2.2rem; border-top: 1px solid var(--line); font-size: .9rem; }
+.references h2 { margin: 1.25rem 0 .5rem; font-size: 1.15rem; }
 .references ol { padding-inline-start: 1.5rem; }
+.references li { margin-block: .4rem; }
+.courses { margin-block: 1rem; padding: 0 .85rem; border: 1px solid var(--line); border-radius: .4rem; }
+.courses summary { padding-block: .7rem; font-weight: 650; cursor: pointer; }
+.course-groups { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.1rem; border-top: 1px solid var(--line); padding-block: 1rem; }
+.course-groups h3 { margin: 0 0 .35rem; font-size: 1rem; }
+.course-groups ul { margin: 0; padding-inline-start: 1.3rem; }
 .faculty { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 1rem; margin-top: 1.3rem; }
 .person { border: 1px solid var(--line); border-radius: .65rem; overflow: hidden; text-align: center; padding-bottom: 1rem; }
 .portrait { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 26%; }
@@ -125,6 +132,7 @@ a.faculty-home { color: var(--red); }
   .cards { gap: .85rem; }
 }
 @media (max-width: 650px) {
+  .course-groups { grid-template-columns: 1fr; }
   .header-inner { flex-wrap: wrap; justify-content: space-between; gap: 0; padding-top: .5rem; }
   .primary { order: 3; width: 100%; justify-content: space-around; }
   .primary a { padding-block: .5rem; }
