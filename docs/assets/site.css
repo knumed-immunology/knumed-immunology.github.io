@@ -25,7 +25,7 @@ h1, h2, h3 { line-height: 1.3; letter-spacing: -.045em; }
 .masthead { position: sticky; top: 0; z-index: 4; background: #fff; border-bottom: 1px solid #ece6e5; }
 .header-inner, .brand, .primary, .actions { display: flex; align-items: center; }
 .header-inner { min-height: 3.6rem; gap: 2rem; }
-.brand, .primary a, .login, .button, .news-card a, .profile-links a { text-decoration: none; }
+.brand, .primary a, .login, .button, .news-card a { text-decoration: none; }
 .brand { gap: .6rem; font-size: 1.07rem; font-weight: 750; letter-spacing: -.05em; white-space: nowrap; }
 .brand img { width: 2.2rem; height: 2.2rem; }
 .primary { gap: 1.9rem; margin-inline: auto; }
@@ -97,15 +97,20 @@ footer a:hover { color: white; }
 .portrait { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 26%; }
 .person h3 { margin-top: .8rem; font-size: 1.25rem; }
 .person p { color: var(--muted); margin-block: .25rem; }
-.profile-links { display: flex; justify-content: center; margin: .7rem .3rem 0; }
-.profile-links > * { display: grid; place-items: center; width: 2.75rem; height: 2.75rem; border-radius: 50%; background: #fff1f2; }
-.profile-links .home-unavailable { background: #f0f0f0; }
-.home-unavailable .ui-icon { filter: grayscale(1); opacity: .7; }
-.profile-links .ui-icon { width: 1.15rem; height: 1.15rem; }
-.profile-links a:is(:hover, :focus-visible) { background: var(--red); }
-.profile-links a:is(:hover, :focus-visible) .ui-icon { filter: brightness(0) invert(1); }
+.faculty-name { display: flex; align-items: center; justify-content: center; gap: .2em; margin-top: .8rem; font-size: 1.25rem; }
+.faculty-name h3 { margin: 0; font-size: inherit; }
+.faculty-home { display: inline-grid; place-items: center; width: 1.3em; height: 1.3em; color: #757575; }
+a.faculty-home { color: var(--red); }
+.faculty-home::before {
+  content: "";
+  width: 1.125em;
+  height: 1em;
+  background-color: currentColor;
+  -webkit-mask: url("icons/lab-home.svg") center / contain no-repeat;
+  mask: url("icons/lab-home.svg") center / contain no-repeat;
+}
 @media (prefers-reduced-motion: no-preference) {
-  .profile-links a, .hero .button { transition: background-color .15s ease-out; }
+  .hero .button { transition: background-color .15s ease-out; }
   .news-card { transition: border-color .15s, box-shadow .15s; }
 }
 .staff { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
